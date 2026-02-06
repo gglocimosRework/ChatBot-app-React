@@ -1,0 +1,13 @@
+      .app-container {
+        display: flex;
+        flex-direction: column;
+        height: 95vh;
+
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+
+       
+      }
+      
+    
